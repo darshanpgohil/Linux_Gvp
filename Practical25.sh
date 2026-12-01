@@ -39,9 +39,11 @@ case $ch in
          if command -v ss >/dev/null 2>&1
          then
               ss -lntup
-         elif then command -v netstat  >/dev/null 2>&1
-          else
-                echo "Neither ss nor netstat is installed"
+         elif command -v netstat  >/dev/null 2>&1
+         then
+              netstat -lntup
+         else
+              echo "Neither ss nor netstat is installed"
          fi
     ;;
       7) echo "Failed Services : " 
