@@ -11,7 +11,7 @@ if [ -d "$dir" ]
 then
     for file in "dir/"*
     do
-              if [ -f "$file" ] && file "$file" | greb -q "text"
+              if [ -f "$file" ] && file "$file" | grep -q "text"
               then
                             echo "$file"
               fi
